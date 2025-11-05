@@ -1,0 +1,41 @@
+.div{
+    width: 60vw;
+    height:fit-content;
+    margin:auto;
+    align-items: center;
+    border: .5px solid bisque;
+    border-radius: 10px;
+    background-color: beige;
+}
+
+h1{
+    margin-left: 1vw ;
+    color: rgb(50, 50, 50);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bolder;
+
+}
+ 
+ #todo-input{
+    width: 25vw;
+    margin: 1vw;
+    padding: 0.5vw;
+}
+
+button{
+    padding: 0.5vw;
+
+}
+
+#todo-list{
+    padding: 10px;
+    list-style-type:decimal;
+    margin-inline: 15px;
+    
+}
+
+#add-todo{
+    width: 4vw;
+    
+}
+
